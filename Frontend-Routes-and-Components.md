@@ -1,7 +1,7 @@
 Component organization:
 * `Root`
    * `App`
-      * `NavBar`
+      * `PlayersBar`
       * `Modal`
       * (main component)
       * `Footer`
@@ -20,6 +20,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/sports/:id`
      * `ArticlesItem`
      * `ScoresItem`
-* `/team/:id`
+* `/teams/:id`
      * `ArticlesItem`
      * `ScoresItem`
