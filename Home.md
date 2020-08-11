@@ -25,6 +25,7 @@ Markdown rendering errors
 -Subscription to Sports/Teams
 
 
+
 -Discussion of technologies used:
 This project is an implementation of a purely Javascript app using the MERN stack for both frontend and backend.
 -MongoDB
@@ -47,14 +48,26 @@ password (digested
 preferences = {sport, team} (fetch based on preferences, Object.values(preferences).map ???, default sample request of every sport if no preference, or geolocation sport data from the feed)
 
 Sample State (Redux Store)
-Reducers
-entities
+Reducers{
+entities:{
+  users
+  
+
 session
 errors
 UI
+}
 
 Routes(frontend/backend)
 Frontend
+signup -> '/signup'
+login -> '/login'
+home page -> '/home'
+sports category page -> '/sports'
+sports articles page-> '/sports/articles'
+
+
+
 
 Backend
 
