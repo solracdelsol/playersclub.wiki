@@ -1,7 +1,7 @@
 Welcome to the playersclub wiki!
 
 # PlayersClub Design Docs
-** [PlayersClub](https://playersclub.herokuapp.com/) **
+PlayersClub](https://playersclub.herokuapp.com/)
 
 * [MVP List](https://github.com/solracdelsol/playersclub/wiki/MVP-List)
 * [Schema](https://github.com/solracdelsol/playersclub/wiki/Schema)
